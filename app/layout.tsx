@@ -28,7 +28,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: c.negocio.nombre,
     description: "Contesta a tus clientes por WhatsApp en segundos, les da cita y te avisa cuando te toca a ti.",
-    applicationName: "CRM de WhatsApp con IA",
+    applicationName: "CRM ALBRA",
     icons: { icon: logo ?? "/icono.svg" },
   };
 }
